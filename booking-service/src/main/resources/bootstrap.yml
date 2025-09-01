@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: booking-service
+  cloud:
+    config:
+      uri: http://config-service:8888
+      profile: prod

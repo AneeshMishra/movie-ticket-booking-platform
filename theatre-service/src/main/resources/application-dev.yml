@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/theatredb
+    username: movie
+    password: movie123
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
